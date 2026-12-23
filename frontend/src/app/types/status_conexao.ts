@@ -1,0 +1,1 @@
+export type StatusConexao = "connecting" | "open" | "close" | "error";
